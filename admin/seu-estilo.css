@@ -1,0 +1,112 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f6f8fa;
+    margin: 0;
+    padding: 0;
+}
+
+.publicacoes-recentes-titulo {
+    font-size: 1.5rem; /* diminui o tamanho do texto */
+    font-weight: bold;
+}
+
+form {
+    background: #fff;
+    max-width: 700px;
+    margin: 32px auto;
+    padding: 32px 40px 24px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+h3 {
+    margin-top: 40px;
+    color: #2d3748;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #374151;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #f9fafb;
+    margin-bottom: 8px;
+    transition: border-color 0.2s;
+}
+input[type="text"]:focus, select:focus, textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+input[type="file"] {
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+button[type="submit"] {
+    background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 24px;
+    box-shadow: 0 2px 8px rgba(37,99,235,0.08);
+    transition: background 0.2s;
+}
+button[type="submit"]:hover {
+    background: linear-gradient(90deg, #1e40af 0%, #2563eb 100%);
+}
+
+.sucesso {
+    background: #d1fae5;
+    color: #065f46;
+    border: 1px solid #10b981;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+.erro {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #ef4444;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+ul li {
+    background: #f3f4f6;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+img, video {
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}

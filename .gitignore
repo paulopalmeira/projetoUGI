@@ -1,0 +1,12 @@
+# Banco de dados SQLite
+*.db
+*.sqlite
+
+# Logs
+*.log
+cms/integridados/logs/
+
+# Arquivos de dados dinâmicos
+cms/acessos.json
+cms/admin/login_attempts.json
+cms/uploads/*

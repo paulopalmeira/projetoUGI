@@ -1,0 +1,31 @@
+# Logs
+logs/
+*.log
+
+# Banco de dados de desenvolvimento
+*.db-journal
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos do editor
+.vscode/
+.idea/
+
+# Arquivos de configuração local
+config.local.php
+
+# Cache
+cache/
+
+# Arquivos de upload em desenvolvimento (descomente se necessário)
+# uploads/
